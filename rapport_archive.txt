@@ -1,0 +1,33 @@
+RAPPORT D'ARCHIVE  (genere le 2026-12-17T13:18:45Z)
+============================================================
+Mesures dans l'archive : 76769
+Premiere mesure : 2026-11-24T19:45:28Z
+Derniere mesure : 2026-12-17T13:18:42Z
+
+Par origine :
+  csv            4319
+  firebase       17997
+  firebase+csv   54453
+
+Anciennes mesures (toutes les 5 s, sans chauffe ni valeurs brutes) : 0
+Mesures de la version actuelle (1 par minute) : 76769
+  dont pendant la chauffe (a ecarter de l'entrainement) : 3360
+
+Elements ecartes ou corriges :
+  Mesures Firebase sans date valide (ecartees) : 0
+  Doublons dans Firebase (ecartes) : 0
+  Mesures presentes dans Firebase ET dans le CSV : 54453
+  Lignes du CSV local ignorees (abimees ou sans date) : 0
+
+DISPONIBILITE (par minute : au moins une mesure dans la minute)
+  Minutes couvertes : 22927 sur 32734  =  70.0 %
+  Trous de plus de 3 min : 65
+  Les plus longs :
+      17.4 h   du 2026-12-16T07:38:14Z  au  2026-12-17T01:04:35Z
+      16.7 h   du 2026-12-10T19:15:59Z  au  2026-12-11T11:55:02Z
+      14.9 h   du 2026-12-01T02:28:12Z  au  2026-12-01T17:22:48Z
+      14.9 h   du 2026-12-07T20:37:59Z  au  2026-12-08T11:31:12Z
+      10.0 h   du 2026-12-12T01:23:09Z  au  2026-12-12T11:22:52Z
+       9.7 h   du 2026-12-12T21:45:40Z  au  2026-12-13T07:29:06Z
+       8.9 h   du 2026-11-27T10:46:12Z  au  2026-11-27T19:40:29Z
+       7.1 h   du 2026-12-07T00:23:57Z  au  2026-12-07T07:31:44Z

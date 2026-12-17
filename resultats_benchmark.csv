@@ -1,0 +1,10 @@
+mesures,etape,outil,secondes,mesures_par_s
+100800,ecriture parquet,pyarrow,0.13,771366
+100800,agregation capteur x heure,pandas,0.1,1031587
+100800,agregation capteur x heure,duckdb,0.14,745136
+1000800,ecriture parquet,pyarrow,0.92,1093621
+1000800,agregation capteur x heure,pandas,0.16,6214941
+1000800,agregation capteur x heure,duckdb,0.12,8640845
+10000800,ecriture parquet,pyarrow,8.05,1242602
+10000800,agregation capteur x heure,pandas,1.24,8047078
+10000800,agregation capteur x heure,duckdb,0.18,54802357

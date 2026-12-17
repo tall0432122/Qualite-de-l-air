@@ -1,0 +1,42 @@
+ANALYSE EXPLORATOIRE  (heures en UTC = heure de Mauritanie)
+============================================================
+Periode : 2026-11-24 19:45  ->  2026-12-14 16:25
+Mesures dans l'archive            : 58618
+  dont chauffe (drapeau de la carte) : 3095
+  dont stabilisation (+30 min)        : 4884
+  mesures retenues pour l'analyse    : 50639
+
+DISPONIBILITE
+  Minutes avec au moins une mesure (toutes) : 69.6 %
+  Minutes exploitables (hors chauffe)        : 55.9 %
+
+TRONCONS CONTINUS (minutes consecutives exploitables, hors chauffe)
+  Nombre de troncons                : 103
+  Duree mediane                     : 50 min
+  Duree maximale                    : 24.5 h
+  Troncons >= 90 min (utilisables par le modele) : 42
+  Total dans ces troncons           : 240.6 h
+
+CHAUFFE APRES REDEMARRAGE
+  Redemarrages detectes : 103 (courbes d'au moins 30 min : 87)
+  Resistance a 15 min / resistance a 120 min : mediane 0.98  (sur 64 redemarrages)
+  Resistance a 30 min / resistance a 120 min : mediane 1.00  (sur 64 redemarrages)
+  Resistance a 60 min / resistance a 120 min : mediane 0.98  (sur 64 redemarrages)
+  (un rapport de 1,00 signifie que le capteur est deja stable)
+
+CORRELATIONS DE SPEARMAN (minutes exploitables)
+  indice        / temperature : +0.11
+  indice        / humidite    : +0.33
+  mq_resistance / temperature : -0.11
+  mq_resistance / humidite    : -0.33
+  (une correlation n'est pas une cause : elle indique une dependance possible)
+
+INDICE (minutes exploitables, hors chauffe)
+  count  15966.0
+  mean   371.0
+  std    542.1
+  min    0.0
+  25%    96.9
+  50%    202.6
+  75%    506.4
+  max    12282.3

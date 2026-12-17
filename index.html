@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qualité de l'air</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <h2>🌍 Surveillance de la qualité de l'air</h2>
+
+    <div id="statut" class="attente">En attente de données...</div>
+
+    <section class="cartes">
+        <div class="carte">
+            <div class="titre">🌫 Indice MQ-135</div>
+            <div class="valeur" id="v-indice">--</div>
+            <div class="unite">ppm éq. CO₂ (estimation)</div>
+        </div>
+        <div class="carte">
+            <div class="titre">🌡 Température</div>
+            <div class="valeur" id="v-temp">--</div>
+            <div class="unite">°C</div>
+        </div>
+        <div class="carte">
+            <div class="titre">💧 Humidité</div>
+            <div class="valeur" id="v-hum">--</div>
+            <div class="unite">%</div>
+        </div>
+        <div class="carte">
+            <div class="titre">🌍 Qualité</div>
+            <div class="valeur petite" id="v-qualite">--</div>
+            <div class="unite" id="v-heure">--</div>
+        </div>
+    </section>
+
+    <p id="source" class="inconnue">Source : --</p>
+    <p id="details">--</p>
+
+    <div id="alerte" class="neutre">En attente de données...</div>
+
+    <section class="bloc">
+        <div class="plages">
+            <button class="plage actif" data-plage="1h">1 h</button>
+            <button class="plage" data-plage="6h">6 h</button>
+            <button class="plage" data-plage="24h">24 h</button>
+        </div>
+
+        <h3>Indice de pollution (équivalent CO₂ estimé)</h3>
+        <div class="graphique"><canvas id="graph-indice"></canvas></div>
+
+        <h3>Température et humidité</h3>
+        <div class="graphique"><canvas id="graph-temp"></canvas></div>
+
+        <h3>Statistiques sur la période</h3>
+        <table id="stats">
+            <thead>
+                <tr><th>Grandeur</th><th>Minimum</th><th>Moyenne</th><th>Maximum</th></tr>
+            </thead>
+            <tbody id="stats-corps"></tbody>
+        </table>
+    </section>
+
+    <h3>📜 Dernières mesures</h3>
+    <ul id="historique"></ul>
+
+    <p class="note">
+        L'indice est une estimation obtenue avec un capteur MQ-135, sensible à plusieurs gaz :
+        ce n'est pas une mesure de CO₂ calibrée. Les mesures de chauffe sont exclues des graphiques.
+    </p>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

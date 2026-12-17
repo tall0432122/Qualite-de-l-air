@@ -1,0 +1,162 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+p {
+    text-align: center;
+    margin: 8px 0;
+}
+
+/* Statut du capteur */
+#statut {
+    max-width: 700px;
+    margin: 10px auto 20px auto;
+    padding: 8px 12px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.95em;
+}
+#statut.en-ligne   { background: #e8f8f5; color: #27ae60; }
+#statut.hors-ligne { background: #fce4e4; color: #c0392b; }
+#statut.attente    { background: #ecf0f1; color: #7f8c8d; }
+
+/* Cartes de mesure */
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+}
+.carte {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.carte .titre  { color: #7f8c8d; font-size: 0.9em; }
+.carte .valeur { font-size: 2em; font-weight: bold; margin: 6px 0; }
+.carte .valeur.petite { font-size: 1.2em; padding: 10px 0; }
+.carte .unite  { color: #7f8c8d; font-size: 0.8em; }
+
+#v-indice { color: #e67e22; }
+#v-temp   { color: #e74c3c; }
+#v-hum    { color: #3498db; }
+
+/* Couleur de la qualité */
+#v-qualite.qualite-excellente { color: #27ae60; }
+#v-qualite.qualite-bonne      { color: #2ecc71; }
+#v-qualite.qualite-moyenne    { color: #e67e22; }
+#v-qualite.qualite-mauvaise   { color: #e74c3c; }
+#v-qualite.qualite-chauffe,
+#v-qualite.qualite-inconnue   { color: #7f8c8d; }
+
+/* Source de la mesure */
+#source { font-weight: bold; }
+#source.reel     { color: #27ae60; }
+#source.simule   { color: #d35400; }
+#source.inconnue { color: #7f8c8d; }
+
+#details { font-size: 0.85em; color: #7f8c8d; }
+
+/* Alerte */
+#alerte {
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+#alerte.neutre  { background: #ecf0f1; color: #2c3e50; border-left: 6px solid #bdc3c7; }
+#alerte.danger  { background: #fce4e4; color: #c0392b; border-left: 6px solid #e74c3c; }
+#alerte.alerte  { background: #fff6e5; color: #d35400; border-left: 6px solid #f39c12; }
+#alerte.ok      { background: #e8f8f5; color: #27ae60; border-left: 6px solid #2ecc71; }
+
+/* Graphiques */
+.bloc {
+    max-width: 900px;
+    margin: 0 auto;
+}
+.plages {
+    text-align: center;
+    margin-bottom: 10px;
+}
+.plage {
+    border: 1px solid #bdc3c7;
+    background: #fff;
+    padding: 6px 18px;
+    margin: 0 3px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.95em;
+}
+.plage.actif {
+    background: #3498db;
+    border-color: #3498db;
+    color: #fff;
+}
+.graphique {
+    background: #fff;
+    border-radius: 10px;
+    padding: 10px;
+    height: 280px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Tableau de statistiques */
+#stats {
+    width: 100%;
+    background: #fff;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+#stats th, #stats td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ecf0f1;
+}
+#stats th { background: #ecf0f1; color: #2c3e50; }
+
+/* Historique */
+ul#historique {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 20px auto;
+}
+ul#historique li {
+    background: #fff;
+    border-left: 5px solid #3498db;
+    margin: 10px 0;
+    padding: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-radius: 5px;
+    font-size: 0.9em;
+}
+
+.note {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 0.8em;
+    color: #7f8c8d;
+}
+
+@media (max-width: 600px) {
+    body { padding: 10px; }
+    .graphique { height: 230px; }
+}
